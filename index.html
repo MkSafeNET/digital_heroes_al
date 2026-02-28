@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HERONJTË DIGJITALË - LOJË EDUKATIVE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <header>
+            <div class="logo-container logo-left" style="display: flex;">
+                <img src="./images/logo_CKM.svg" alt="Knowledge Center Logo" class="logo">
+            </div>
+
+            <div class="header-center">
+                <h1>HERONJTË DIGJITALË</h1>
+                <h2>ZGJEDHJET E MIA ONLINE</h2>
+                <p class="subtitle">LOJË EDUKATIVE</p>
+            </div>
+   
+            <div class="logo-container logo-right" style="display: flex;">
+                <img src="./images/Logo_MKSN.svg" alt="MKSN Logo" class="logo">
+            </div>
+            
+            <!-- Mobile layout - logos in a row -->
+            <div class="mobile-logos" style="display: none;">
+                <div class="logo-container">
+                    <img src="./images/logo_CKM.svg" alt="Knowledge Center Logo" class="logo">
+                </div>
+                <div class="logo-container">
+                    <img src="./images/Logo_MKSN.svg" alt="MKSN Logo" class="logo">
+                </div>
+            </div>
+        </header>
+
+        <div class="content">
+            <!-- This is the first slide (one slide) -->
+            <div id="titleSlideContainer" class="title-slide active">
+                <div id="titleSlide" class="title-slide active">
+                    <!-- Content will be loaded here dynamically -->
+                </div>
+            </div>
+
+            <!-- Introductory Slides (five slides) -->
+            <div id="introSlides" class="educational-slide active">
+                <div class="educational-content">
+                    <div class="educational-image-placeholder" id="introSlide1Image">
+                        <img src="./images/dh_1_of_5.jpeg" class="image_right" alt="User">
+                    </div>
+                    <div class="educational-text">
+                        <h1 id="introSlide1Title">
+                            <!-- Content will be loaded here dynamically -->
+                        </h1>
+                        <h2 id="introSlide1Subtitle">
+                            <!-- Content will be loaded here dynamically -->
+                        </h2>
+                        <div id="introSlide1Text">
+                            <!-- Content will be loaded here dynamically -->
+                        </div>
+                    </div>
+                </div>
+                <div class="educational-navigation">
+                    <button id="introSlidePrev" class="nav-button" disabled>
+                        ← Paraardhësi
+                    </button>
+                    <div class="slide-counter" id="introSlideCounter">Rrëshqitja 1 nga 4</div>
+                    <button id="introSlideNext" class="nav-button">
+                        <!-- Content will be loaded here dynamically (Tjetri →) --->
+                    </button>
+                </div>
+            </div>
+
+            <!-- Level 1 Intro -->
+            <div id="level1Intro" class="level-intro-screen active">
+                <div class="header" id="level1IntroHeader" style="background-color:#4CAF50; background:linear-gradient(135deg, #4CAF50 0%, #9efd57 100%)">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="level-description">
+                    <p>🎯 <strong>Qëllimi i nivelit:</strong> Të mësosh se si të njohësh dhe të përballesh me kërcënimet themelore në internet.</p>
+                    <p>📝 <strong>Përmbajtja:</strong></p>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>4 rrëshqitje edukative para kuizit</li>
+                        <li>5 situata reale nga jeta e përditshme në internet</li>
+                        <li>Pyetje për njohjen e situatave të rrezikshme</li>
+                        <li>Mësimi i përgjigjeve të sigurta</li>
+                        <li>Rezultati maksimal: 500 pikë</li>
+                    </ul>
+                    <p style="margin-top: 15px;">⚠️ <strong>E rëndësishme:</strong> Çdo situatë ka tre përgjigje të mundshme. Zgjidh më të sigurtën!</p>
+                </div>
+                <button id="startLevel1" class="level-start-button">
+                    Fillo Nivelin 1
+                </button>
+            </div>
+
+            <!-- Level 1 Educational Slides -->
+            <div id="level1Slides" class="educational-slide">
+                <div class="header" id="level1SlidesHeader" style="background-color:#4CAF50; background:linear-gradient(135deg, #4CAF50 0%, #9efd57 100%)">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="educational-content">
+                    <div class="educational-image-placeholder" id="level1Slide1Image"></div>
+                    <div class="educational-text">
+                        <h1 id="level1Slide1Title"></h1>
+                        <h2 id="level1Slide1Subtitle"></h2>
+                        <p id="level1Slide1Text"></p>
+                    </div>
+                </div>
+                <div class="educational-navigation">
+                    <button id="level1SlidePrev" class="nav-button" disabled>
+                        ← Paraardhësi
+                    </button>
+                    <div class="slide-counter" id="level1SlideCounter">Rrëshqitja 1 nga 4</div>
+                    <button id="level1SlideNext" class="nav-button">
+                        Tjetri →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Level 1 Questions -->
+            <div id="level1Questions" class="question-screen">
+                <!-- Level 1 content will be loaded here dynamically -->
+            </div>
+
+            <!-- Level 1 Completion -->
+            <div id="level1Complete" class="level-complete-screen">
+                <div class="header" id="level1CompleteHeader" style="background-color:#4CAF50; background:linear-gradient(135deg, #4CAF50 0%, #9efd57 100%)">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <h2 class="level-complete-title">🎉 Urime!</h2>
+                <div class="level-score-container">
+                    <div class="level-score-text">Rezultati yt për Nivelin 1:</div>
+                    <div class="level-score-display" id="level1Score">0/500</div>
+                    <div class="level-score-text" id="level1Percentage">0%</div>
+                </div>
+                <div class="completion-message">
+                    <p>✅ <strong>E përfundove me sukses Nivelin 1!</strong></p>
+                    <p>Mësove se si të njohësh kërcënimet themelore në internet dhe si të reagosh në mënyrë të sigurt.</p>
+                    <p>Tani je gati për sfidën tjetër!</p>
+                </div>
+                <button id="continueToLevel2" class="continue-button">
+                    Vazhdo në Nivelin 2 →
+                </button>
+            </div>
+
+            <!-- Level 2 Intro -->
+            <div id="level2Intro" class="level-intro-screen">
+                <div class="header" id="level2IntroHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #faa831 0%, #e4921c 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="level-description">
+                    <p>🎯 <strong>Qëllimi i nivelit:</strong> Të mësosh se si t'i mbrosh të dhënat e tua personale në internet.</p>
+                    <p>📝 <strong>Përmbajtja:</strong></p>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>4 rrëshqitje edukative para kuizit</li>
+                        <li>Pyetje me zvarritje dhe lëshim me tre kategori</li>
+                        <li>4 pyetje shtesë situative</li>
+                        <li>Të mësuarit se çfarë është e sigurt të ndahet</li>
+                        <li>Rezultati maksimal: 300 pikë</li>
+                    </ul>
+                    <p style="margin-top: 15px;">🔐 <strong>Mbaj mend:</strong> Të dhënat e tua personale janë fuqia jote. Ruaji si një hero i vërtetë dixhital!</p>
+                </div>
+                <button id="startLevel2" class="level-start-button">
+                    Fillo Nivelin 2
+                </button>
+            </div>
+
+            <!-- Level 2 Educational Slides -->
+            <div id="level2Slides" class="educational-slide">
+                <div class="header" id="level2SlidesHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #faa831 0%, #e4921c 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="educational-content">
+                    <div class="educational-image-placeholder" id="level2Slide1Image"></div>
+                    <div class="educational-text">
+                        <h1 id="level2Slide1Title"></h1>
+                        <h2 id="level2Slide1Subtitle"></h2>
+                        <p id="level2Slide1Text"></p>
+                    </div>
+                </div>
+                <div class="educational-navigation">
+                    <button id="level2SlidePrev" class="nav-button" disabled>
+                        ← Paraardhësi
+                    </button>
+                    <div class="slide-counter" id="level2SlideCounter">Rrëshqitja 1 nga 4</div>
+                    <button id="level2SlideNext" class="nav-button">
+                        Tjetri →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Level 2 Drag & Drop Question -->
+            <div id="level2DragDrop" class="question-screen">
+                <div class="header" id="level2DragDropHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #faa831 0%, #e4921c 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="question-header">
+                    <div class="question-title">Pyetja 1: "Çfarë mund dhe çfarë nuk duhet të publikosh në internet?"</div>
+                    <div class="question-text">
+                        <p>Zvarrit artikujt në shportën e duhur:</p>
+                        <p>🟢 <strong>I SIGURT</strong> - Mund t'i publikosh në mënyrë të sigurt</p>
+                        <p>🟠 <strong>ME RREZIK</strong> - Kujdes, mund të ketë pasoja</p>
+                        <p>🔴 <strong>I RREZIKSHËM</strong> - KURRË mos i publiko!</p>
+                    </div>
+                </div>
+                
+                <div class="items-pool">
+                    <h3>Zvarrit artikujt nga këtu:</h3>
+                    <div class="pool-items" id="dragItemsPool">
+                        <!-- Drag items will be added here by JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="drag-drop-container">
+                    <!-- Safe Basket -->
+                    <div class="drop-basket basket-safe">
+                        <div class="basket-header">🟢 I SIGURT</div>
+                        <div class="basket-items" data-category="safe"></div>
+                    </div>
+
+                    <!-- Risky Basket -->
+                    <div class="drop-basket basket-risky">
+                        <div class="basket-header">🟠 ME RREZIK</div>
+                        <div class="basket-items" data-category="risky"></div>
+                    </div>
+
+                    <!-- Dangerous Basket -->
+                    <div class="drop-basket basket-dangerous">
+                        <div class="basket-header">🔴 I RREZIKSHËM</div>
+                        <div class="basket-items" data-category="dangerous"></div>
+                    </div>
+                </div>
+
+                <button id="dragDropSubmit" class="submit-button" disabled>
+                    Konfirmo përgjigjet
+                </button>
+
+                <div class="navigation">
+                    <button id="dragDropPrev" class="nav-button" disabled>
+                        ← Paraardhësi
+                    </button>
+                    
+                    <div class="progress-section">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="dragDropProgress"></div>
+                        </div>
+                        <div class="progress-text">Pyetja 1 nga 5</div>
+                    </div>
+
+                    <button id="dragDropNext" class="nav-button" disabled>
+                        Tjetri →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Level 2 Regular Questions -->
+            <div id="level2Questions" class="question-screen">
+                <!-- Level 2 questions 2-5 will be loaded here dynamically -->
+            </div>
+
+            <!-- Level 2 Completion -->
+            <div id="level2Complete" class="level-complete-screen">
+                <div class="header" id="level2CompleteHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #faa831 0%, #e4921c 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <h2 class="level-complete-title">🏆 Shkëlqyeshëm!</h2>
+                <div class="level-score-container">
+                    <div class="level-score-text">Rezultati yt për Nivelin 2:</div>
+                    <div class="level-score-display" id="level2Score">0/300</div>
+                    <div class="level-score-text" id="level2Percentage">0%</div>
+                </div>
+                <div class="completion-message">
+                    <p>🔐 <strong>Të dhënat e tua personale janë fuqia jote.</strong></p>
+                    <p>Tani e di se çfarë është e sigurt të ndash në internet dhe çfarë duhet të mbahet private.</p>
+                    <p>Ruaji të dhënat e tua si një hero i vërtetë dixhital!</p>
+                </div>
+                <button id="continueToLevel3" class="continue-button">
+                    Vazhdo në Nivelin 3 →
+                </button>
+            </div>
+
+            <!-- Level 3 Intro -->
+            <div id="level3Intro" class="level-intro-screen">
+                <div class="header" id="level3IntroHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #0066a1 0%, #56a9d9 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="level-description">
+                    <p>🎯 <strong>Qëllimi i nivelit:</strong> Të mësosh se si të menaxhosh gjurmën tënde dixhitale dhe të lësh një gjurmë pozitive në internet.</p>
+                    <p>📝 <strong>Përmbajtja:</strong></p>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>5 pyetje për menaxhimin e identitetit dixhital</li>
+                        <li>Situata për të menduar para publikimit</li>
+                        <li>Aftësi për krijimin e një prezence pozitive në internet</li>
+                        <li>Rezultati maksimal: 500 pikë</li>
+                    </ul>
+                    <p style="margin-top: 15px;">👣 <strong>Mbaj mend:</strong> Ajo që publikon sot, mund të të ndjekë nesër. Ji i mençur me gjurmën tënde dixhitale.</p>
+                </div>
+                <button id="startLevel3" class="level-start-button">
+                    Fillo Nivelin 3
+                </button>
+            </div>
+
+            <!-- Level 3 Educational Slides -->
+            <div id="level3Slides" class="educational-slide">
+                <div class="header" id="level3SlidesHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #0066a1 0%, #56a9d9 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="educational-content">
+                    <div class="educational-image-placeholder" id="level3Slide1Image"></div>
+                    <div class="educational-text">
+                        <h1 id="level3Slide1Title"></h1>
+                        <h2 id="level3Slide1Subtitle"></h2>
+                        <p id="level3Slide1Text"></p>
+                    </div>
+                </div>
+                <div class="educational-navigation">
+                    <button id="level3SlidePrev" class="nav-button" disabled>
+                        ← Paraardhësi
+                    </button>
+                    <div class="slide-counter" id="level3SlideCounter">Rrëshqitja 1 nga 4</div>
+                    <button id="level3SlideNext" class="nav-button">
+                        Tjetri →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Level 3 Questions -->
+            <div id="level3Questions" class="question-screen">
+                <!-- Level 3 content will be loaded here dynamically -->
+            </div>
+
+            <!-- Level 3 Completion -->
+            <div id="level3Complete" class="level-complete-screen">
+                <div class="header" id="level3CompleteHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #0066a1 0%, #56a9d9 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <h2 class="level-complete-title">👣 Shkëlqyeshëm!</h2>
+                <div class="level-score-container">
+                    <div class="level-score-text">Rezultati yt për Nivelin 3:</div>
+                    <div class="level-score-display" id="level3Score">0/500</div>
+                    <div class="level-score-text" id="level3Percentage">0%</div>
+                </div>
+                <div class="completion-message">
+                    <p>🔵 <strong>Gjurma jote dixhitale është karta jote e vizitës.</strong></p>
+                    <p>Tani e di se ajo që publikon sot mund të të ndjekë nesër.</p>
+                    <p>Ji i mençur me gjurmën tënde dixhitale dhe lër një gjurmë pozitive!</p>
+                </div>
+                <button id="continueToLevel4" class="continue-button">
+                    Vazhdo në Nivelin 4 →
+                </button>
+            </div>
+
+            <!-- Level 4 Intro -->
+            <div id="level4Intro" class="level-intro-screen">
+                <div class="header" id="level4IntroHeader" style="background-color: #d93234; background: linear-gradient(135deg, #d93234 0%, #fb7b7d 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="level-description">
+                    <p>🎯 <strong>Qëllimi i nivelit:</strong> Të mësosh se si të marrësh vendime etike në internet dhe të sillesh me respekt ndaj të tjerëve.</p>
+                    <p>📝 <strong>Përmbajtja:</strong></p>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>5 dilema etike nga jeta e përditshme në internet</li>
+                        <li>Situata për të menduar për të mirën e komunitetit</li>
+                        <li>Aftësi për sjellje të përgjegjshme online</li>
+                        <li>Rezultati maksimal: 500 pikë</li>
+                    </ul>
+                    <p style="margin-top: 15px;">⚖️ <strong>Mbaj mend:</strong> Fuqia e vërtetë online është në respekt, guxim dhe përgjegjësi. Zgjidh të jesh hero dixhital! 🛡️</p>
+                </div>
+                <button id="startLevel4" class="level-start-button">
+                    Fillo Nivelin 4
+                </button>
+            </div>
+
+            <!-- Level 4 Educational Slides -->
+            <div id="level4Slides" class="educational-slide">
+                <div class="header" id="level4SlidesHeader" style="background-color: #d93234; background: linear-gradient(135deg, #d93234 0%, #fb7b7d 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="educational-content">
+                    <div class="educational-image-placeholder" id="level4Slide1Image"></div>
+                    <div class="educational-text">
+                        <h1 id="level4Slide1Title"></h1>
+                        <h2 id="level4Slide1Subtitle"></h2>
+                        <p id="level4Slide1Text"></p>
+                    </div>
+                </div>
+                <div class="educational-navigation">
+                    <button id="level4SlidePrev" class="nav-button" disabled>
+                        ← Paraardhësi
+                    </button>
+                    <div class="slide-counter" id="level4SlideCounter">Rrëshqitja 1 nga 4</div>
+                    <button id="level4SlideNext" class="nav-button">
+                        Tjetri →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Level 4 Questions -->
+            <div id="level4Questions" class="question-screen">
+                <!-- Level 4 content will be loaded here dynamically -->
+            </div>
+
+            <!-- Level 4 Completion -->
+            <div id="level4Complete" class="level-complete-screen">
+                <div class="header" id="level4CompleteHeader" style="background-color: #d93234; background: linear-gradient(135deg, #d93234 0%, #fb7b7d 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <h2 class="level-complete-title">⚖️ Bravo!</h2>
+                <div class="level-score-container">
+                    <div class="level-score-text">Rezultati yt për Nivelin 4:</div>
+                    <div class="level-score-display" id="level4Score">0/500</div>
+                    <div class="level-score-text" id="level4Percentage">0%</div>
+                </div>
+                <div class="completion-message">
+                    <p>🛡️ <strong>Zgjodhe të jesh hero dixhital!</strong></p>
+                    <p>Mësove se fuqia e vërtetë online është në respekt, guxim dhe përgjegjësi.</p>
+                    <p>Vendimet e tua etike e bëjnë komunitetin në internet një vend më të mirë për të gjithë!</p>
+                </div>
+                <button id="continueToFinal" class="continue-button">
+                    Shiko rezultatet përfundimtare
+                </button>
+            </div>
+
+            <!-- Final Results -->
+            <div id="finalResults" class="final-results-screen">
+                <h2 class="level-complete-title">🎮 Loja përfundoi!</h2>
+                <div class="final-score-container">
+                    <div class="final-score-text">Rezultati i përgjithshëm:</div>
+                    <div class="final-score-display" id="finalTotalScore">0/1300</div>
+                    <div class="final-score-text" id="finalTotalPercentage">0%</div>
+                </div>
+                <div class="final-message" id="finalMessage"></div>
+                <button id="restartGame" class="restart-button">
+                    Fillo përsëri
+                </button>
+            </div>
+
+            <!-- Feedback Popup -->
+            <div id="feedbackPopup" class="popup-overlay">
+                <div class="popup-content" id="popupContent">
+                    <div class="popup-header">
+                        <div class="popup-emoji" id="popupEmoji"></div>
+                        <div class="popup-title" id="popupTitle"></div>
+                    </div>
+                    <div class="popup-body">
+                        <div class="popup-feedback" id="popupFeedback"></div>
+                        <div class="popup-points" id="popupPoints"></div>
+                    </div>
+                    <button id="popupCloseButton" class="popup-close-button">
+                        Mbylle dhe vazhdo
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <audio id="badAnswerSound" preload="auto">
+            <source src="./sounds/bad_answer.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="goodAnswerSound" preload="auto">
+            <source src="./sounds/good_answer.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="excellentAnswerSound" preload="auto">
+            <source src="./sounds/excellent_answer.mp3" type="audio/mpeg">
+        </audio>
+
+        <div id="congratulationsOverlay" class="congratulations-overlay">
+            <div class="congratulations" id="congratulations">
+                <!-- Content will be populated by JavaScript -->
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-column">
+                    <a href="https://mksafenet.mk/" target="_blank">
+                        <img src="./images/Logo_MKSN.svg" alt="MKSafeNet Logo" class="footer-logo left-aligned">
+                    </a>
+                    <p class="footer-text">
+                        MKSafeNet - Qendra e parë Kombëtare për Internet më të Sigurt në vend transformon sigurinë online, duke vendosur një standard të ri për mbrojtjen e fëmijëve dhe të rinjve në hapësirën dixhitale.
+                    </p>
+                </div>
+                
+                <div class="footer-column">
+                    <div class="footer-logos">
+                        <a href="https://knowledge-center.org/" target="_blank">
+                            <img src="./images/logo_CKM.svg" alt="Knowledge Center Logo" class="ckm-logo">
+                        </a>
+                        <img src="./images/logo_EU.png" alt="Co-funded by the European Union" class="eu-logo">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                Center for Knowledge Management © 2025
+            </div>
+        </footer>
+    </div>
+
+    <script src="script_al.js"></script>
+</body>
+</html>
